@@ -1,4 +1,4 @@
-﻿# 📚 VelinScript Dokumentation - Zentrale Übersicht
+# 📚 VelinScript Dokumentation - Zentrale Übersicht
 
 Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 
@@ -6,10 +6,10 @@ Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 
 ## 🚀 Schnellstart
 
-**Neu hier?** Starte mit dem [Getting Started Guide](Guide-getting-started)!
+**Neu hier?** Starte mit dem [Getting Started Guide](guides/getting-started)!
 
-- **[📖 Getting Started](Guide-getting-started)** - Dein erster Einstieg in VelinScript
-- **[📋 Language Specification](Language-specification)** - Vollständige Sprachspezifikation
+- **[📖 Getting Started](guides/getting-started)** - Dein erster Einstieg in VelinScript
+- **[📋 Language Specification](language/specification)** - Vollständige Sprachspezifikation
 - **[🎯 Wann nutze ich was?](wann-nutze-ich-was)** - Entscheidungshilfe für Tools und Features
 - **[📑 Dokumentations-Index](DOKUMENTATIONS-INDEX)** ✅ (Neu in 3.1.0) - Vollständiger Index aller Dokumentationen
 
@@ -18,119 +18,117 @@ Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 ## 📖 Tutorials & Guides
 
 ### Grundlagen
-- **[Tutorial 1: Basics](Guide-tutorial-1-basics)** - Variablen, Funktionen, Structs
-- **[Tutorial 2: APIs](Guide-tutorial-2-apis)** - API-Entwicklung mit VelinScript
-- **[Tutorial 3: Security](Guide-tutorial-3-security)** - Security-Features
-- **[Tutorial 4: Database](Guide-tutorial-4-database)** - Datenbank-Integration
-- **[Tutorial 5: Validation](Guide-tutorial-5-validation)** - Input-Validierung
-- **[Tutorial 6: Authentication](Guide-tutorial-6-authentication)** - Auth-Systeme
+- **[Tutorial 1: Basics](guides/tutorial-1-basics)** - Variablen, Funktionen, Structs
+- **[Tutorial 2: APIs](guides/tutorial-2-apis)** - API-Entwicklung mit VelinScript
+- **[Tutorial 3: Security](guides/tutorial-3-security)** - Security-Features
+- **[Tutorial 4: Database](guides/tutorial-4-database)** - Datenbank-Integration
+- **[Tutorial 5: Validation](guides/tutorial-5-validation)** - Input-Validierung
+- **[Tutorial 6: Authentication](guides/tutorial-6-authentication)** - Auth-Systeme
 
 ### Erweiterte Features
-- **[Tutorial 7: ML/LLM](Guide-tutorial-7-ml)** - Machine Learning & LLM-Integration
-- **[Tutorial 8: Intelligence](Guide-tutorial-8-intelligence)** - VelinAutoDoc, VelinPipeline, @Flow
-- **[Type Inference & Code Ordering](Guide-tutorial-type-inference)** ✅ (Neu in 3.1.0) - Automatische Type-Inference und Code-Sortierung
-- **[System Diagnosis Module](Guide-system-diagnosis)** ✅ (Neu in 3.1.0) - Systemmonitoring und Sicherheitsprüfungen
-- **[Error Handling & Suggestions](Guide-error-handling)** ✅ (Neu in 3.1.0) - Intelligente Fehlerbehandlung mit Lösungsvorschlägen
-- **[Membership Operator (in)](Guide-membership-operator)** ✅ (Neu in 3.1.0) - Der 'in' Operator für Collections und Strings
-- **[ML Training](Guide-tutorial-ml-training)** - ML Model Training
-- **[VelinFlow](Guide-velin-flow)** - Transaktionales Flow-Management
-- **[API-Keys Setup](Guide-api-keys-setup)** - 🔑 API-Keys Konfiguration
+- **[Tutorial 7: ML/LLM](guides/tutorial-7-ml)** - Machine Learning & LLM-Integration
+- **[Tutorial 8: Intelligence](guides/tutorial-8-intelligence)** - VelinAutoDoc, VelinPipeline, @Flow
+- **[Type Inference & Code Ordering](guides/tutorial-type-inference)** ✅ (Neu in 3.1.0) - Automatische Type-Inference und Code-Sortierung
+- **[ML Training](guides/tutorial-ml-training)** - ML Model Training
+- **[VelinFlow](guides/velin-flow)** - Transaktionales Flow-Management
+- **[API-Keys Setup](guides/api-keys-setup)** - 🔑 API-Keys Konfiguration
 
 ### Spezielle Themen
-- **[Pattern Matching](Guide-tutorial-pattern-matching)** - Erweiterte Pattern Matching
-- **[Closures](Guide-tutorial-closures)** - Lambda Functions
-- **[Collections](Guide-tutorial-collections)** - Collections Library
-- **[HTTP Client](Guide-tutorial-http-client)** - HTTP Client Library
-- **[String Interpolation](Guide-tutorial-string-interpolation)** - Format-Strings
-- **[Debugger](Guide-tutorial-debugger)** - Debugging in VS Code
-- **[OAuth2](Guide-tutorial-oauth2)** - OAuth2-Integration
-- **[Privacy](Guide-tutorial-privacy)** - Privacy-Features
-- **[SeaORM](Guide-tutorial-seaorm)** - SeaORM-Integration
+- **[Pattern Matching](guides/tutorial-pattern-matching)** - Erweiterte Pattern Matching
+- **[Closures](guides/tutorial-closures)** - Lambda Functions
+- **[Collections](guides/tutorial-collections)** - Collections Library
+- **[HTTP Client](guides/tutorial-http-client)** - HTTP Client Library
+- **[String Interpolation](guides/tutorial-string-interpolation)** - Format-Strings
+- **[Debugger](guides/tutorial-debugger)** - Debugging in VS Code
+- **[OAuth2](guides/tutorial-oauth2)** - OAuth2-Integration
+- **[Privacy](guides/tutorial-privacy)** - Privacy-Features
+- **[SeaORM](guides/tutorial-seaorm)** - SeaORM-Integration
 
 ### Weitere Guides
-- **[Advanced](Guide-advanced)** - Erweiterte Konzepte
-- **[Backend](Guide-backend)** - Backend-Entwicklung
-- **[Security](Guide-security)** - Security-Best-Practices
-- **[AI/ML](Guide-ai-ml)** - KI & Machine Learning
-- **[Auto-Imports](Guide-auto-imports)** - Automatische Imports
-- **[Plugin Development](Guide-plugin-development)** - Plugin-Entwicklung
-- **[CLI-Referenz](Guide-cli-reference)** ✅ (Neu in 3.1.0) - Vollständige CLI-Referenz
-- **[Vektor-Datenbanken](Guide-vektor-datenbanken)** ✅ (Neu in 3.1.0) - Semantische Suche & RAG
+- **[Advanced](guides/advanced)** - Erweiterte Konzepte
+- **[Backend](guides/backend)** - Backend-Entwicklung
+- **[Security](guides/security)** - Security-Best-Practices
+- **[AI/ML](guides/ai-ml)** - KI & Machine Learning
+- **[Auto-Imports](guides/auto-imports)** - Automatische Imports
+- **[Plugin Development](guides/plugin-development)** - Plugin-Entwicklung
+- **[CLI-Referenz](guides/cli-reference)** ✅ (Neu in 3.1.0) - Vollständige CLI-Referenz
+- **[Vektor-Datenbanken](guides/vektor-datenbanken)** ✅ (Neu in 3.1.0) - Semantische Suche & RAG
 
 ---
 
 ## 📚 API-Referenz
 
 ### Standardbibliothek
-- **[Standard Library](API-standard-library)** - Vollständige API-Referenz (50+ Module, 200+ Funktionen)
-- **[Decorators](API-decorators)** - Alle verfügbaren Decorators
-- **[Frameworks](API-frameworks)** - Framework-Integration
-- **[OpenAPI](API-openapi)** - OpenAPI-Support
-- **[Test Module](API-test_module)** - Testing-API
+- **[Standard Library](api/standard-library)** - Vollständige API-Referenz (50+ Module, 200+ Funktionen)
+- **[Decorators](api/decorators)** - Alle verfügbaren Decorators
+- **[Frameworks](api/frameworks)** - Framework-Integration
+- **[OpenAPI](api/openapi)** - OpenAPI-Support
+- **[Test Module](api/test_module)** - Testing-API
 
 ---
 
 ## 🏗️ Architektur
 
 ### Core-Architektur
-- **[Compiler Architecture](Architecture-compiler-architecture)** - Pass-System und Core
-- **[Pass-Verlauf & Funktionsweise](Architecture-pass-verlauf)** ✅ (Neu in 3.1.0) - Detaillierte Erklärung aller Passes
-- **[ParserPass](Architecture-parser-pass)** ✅ (Neu in 3.1.0) - Parsing & Modul-Auflösung
-- **[DesugaringPass](Architecture-desugaring-pass)** ✅ (Neu in 3.1.0) - Syntaktischer Zucker Transformation
-- **[CodeOrderingPass](Architecture-code-ordering-pass)** ✅ (Neu in 3.1.0) - Automatische Code-Sortierung
-- **[Module Resolution](Architecture-module-resolution)** - Wie Module aufgelöst werden
-- **[Code Generation](Architecture-code-generation)** - Codegen-System
-- **[Framework Integration](Architecture-framework-integration)** - Multi-Framework Support
+- **[Compiler Architecture](architecture/compiler-architecture)** - Pass-System und Core
+- **[Pass-Verlauf & Funktionsweise](architecture/pass-verlauf)** ✅ (Neu in 3.1.0) - Detaillierte Erklärung aller Passes
+- **[Fehlerbehandlung & Lösungsvorschläge](architecture/error-handling)** ✅ (Neu in 3.1.0) <- 25.01.2026 -> Extra - Umfassendes Fehlerbehandlungssystem
+- **[ParserPass](architecture/parser-pass)** ✅ (Neu in 3.1.0) - Parsing & Modul-Auflösung
+- **[DesugaringPass](architecture/desugaring-pass)** ✅ (Neu in 3.1.0) - Syntaktischer Zucker Transformation
+- **[CodeOrderingPass](architecture/code-ordering-pass)** ✅ (Neu in 3.1.0) - Automatische Code-Sortierung
+- **[Module Resolution](architecture/module-resolution)** - Wie Module aufgelöst werden
+- **[Code Generation](architecture/code-generation)** - Codegen-System
+- **[Framework Integration](architecture/framework-integration)** - Multi-Framework Support
 
 ### Erweiterte Features
-- **[Type Inference](Architecture-type-inference)** ✅ (Neu in 3.1.0) - Automatische Type-Inference System
-- **[Code Ordering](Architecture-code-ordering)** ✅ (Neu in 3.1.0) - Automatische Code-Sortierung
-- **[Multi-Target Compilation](Architecture-multi-target-compilation)** - 8 Zielsprachen Support
-- **[IR-Repräsentation](Architecture-ir-representation)** - Intermediate Representation
-- **[Borrow Checker](Architecture-borrow-checker)** - Ownership & Borrowing System
-- **[Parallelization](Architecture-parallelization)** - Automatische Parallelisierung
-- **[Prompt Optimizer](Architecture-prompt-optimizer)** - 90%+ Token-Ersparnis
+- **[Type Inference](architecture/type-inference)** ✅ (Neu in 3.1.0) - Automatische Type-Inference System
+- **[Code Ordering](architecture/code-ordering)** ✅ (Neu in 3.1.0) - Automatische Code-Sortierung
+- **[Multi-Target Compilation](architecture/multi-target-compilation)** - 8 Zielsprachen Support
+- **[IR-Repräsentation](architecture/ir-representation)** - Intermediate Representation
+- **[Borrow Checker](architecture/borrow-checker)** - Ownership & Borrowing System
+- **[Parallelization](architecture/parallelization)** - Automatische Parallelisierung
+- **[Prompt Optimizer](architecture/prompt-optimizer)** - 90%+ Token-Ersparnis
 
 ### KI-Features
-- **[AI Compiler Passes](Architecture-ai-compiler-passes)** - KI-basierte Code-Analyse
-- **[System Generation](Architecture-system-generation)** - Boilerplate-freie System-Generierung
+- **[AI Compiler Passes](architecture/ai-compiler-passes)** - KI-basierte Code-Analyse
+- **[System Generation](architecture/system-generation)** - Boilerplate-freie System-Generierung
 
 ---
 
 ## 🛠️ Tools
 
 ### Entwickler-Tools
-- **[VS Code Extension](Tools-vscode-extension)** - IDE-Integration
-- **[LSP](Tools-lsp)** - Language Server Protocol
-- **[Debugger](Tools-debugger)** - DAP Debugger Server
-- **[Linter](Tools-linter)** - Code-Qualitätsanalyse
-- **[Formatter](Tools-formatter)** - Code-Formatierung
-- **[Hot Reload](Tools-hot-reload)** - Automatisches Neuladen
+- **[VS Code Extension](tools/vscode-extension)** - IDE-Integration
+- **[LSP](tools/lsp)** - Language Server Protocol
+- **[Debugger](tools/debugger)** - DAP Debugger Server
+- **[Linter](tools/linter)** - Code-Qualitätsanalyse
+- **[Formatter](tools/formatter)** - Code-Formatierung
+- **[Hot Reload](tools/hot-reload)** - Automatisches Neuladen
 
 ### Code-Generierung
-- **[Code Generation](Tools-code-generation)** - Code-Generierung
-- **[Library Generator](Tools-library-generator)** - Automatische Bibliotheks-Generierung
-- **[API Doc Generator](Tools-api-doc-generator)** - API-Dokumentationsgenerator
-- **[Boilerplate Generator](Tools-boilerplate-generator)** - Boilerplate-Generierung
+- **[Code Generation](tools/code-generation)** - Code-Generierung
+- **[Library Generator](tools/library-generator)** - Automatische Bibliotheks-Generierung
+- **[API Doc Generator](tools/api-doc-generator)** - API-Dokumentationsgenerator
+- **[Boilerplate Generator](tools/boilerplate-generator)** - Boilerplate-Generierung
 
 ### Testing & Qualität
-- **[Test Runner](Tools-test-runner)** - Test-Ausführung
-- **[Dead Code Detector](Tools-dead-code-detector)** - Ungenutzten Code finden
-- **[Security Scanner](Tools-security-scanner)** - Security-Vulnerabilities scannen
-- **[Profiler](Tools-profiler)** - Performance-Profiling
-- **[Benchmark Runner](Tools-benchmark-runner)** - Benchmark-Ausführung
+- **[Test Runner](tools/test-runner)** - Test-Ausführung
+- **[Dead Code Detector](tools/dead-code-detector)** - Ungenutzten Code finden
+- **[Security Scanner](tools/security-scanner)** - Security-Vulnerabilities scannen
+- **[Profiler](tools/profiler)** - Performance-Profiling
+- **[Benchmark Runner](tools/benchmark-runner)** - Benchmark-Ausführung
 
 ### Weitere Tools
-- **[Package Manager](Tools-package-manager)** - Dependency Management
-- **[REPL](Tools-repl)** - Read-Eval-Print-Loop
-- **[Runtime Inspector](Tools-runtime-inspector)** - Runtime-Analyse
-- **[Dependency Graph](Tools-dependency-graph)** - Abhängigkeits-Graph
-- **[Bundle Analyzer](Tools-bundle-analyzer)** - Bundle-Analyse
-- **[Backup & Rollback](Tools-backup-rollback)** - Backup-Management
-- **[Auto Repair](Tools-auto-repair)** - Automatische Reparatur
+- **[Package Manager](tools/package-manager)** - Dependency Management
+- **[REPL](tools/repl)** - Read-Eval-Print-Loop
+- **[Runtime Inspector](tools/runtime-inspector)** - Runtime-Analyse
+- **[Dependency Graph](tools/dependency-graph)** - Abhängigkeits-Graph
+- **[Bundle Analyzer](tools/bundle-analyzer)** - Bundle-Analyse
+- **[Backup & Rollback](tools/backup-rollback)** - Backup-Management
+- **[Auto Repair](tools/auto-repair)** - Automatische Reparatur
 
 ### Tools-Übersicht
-- **[TOOLS_ÜBERSICHT](Tools-TOOLS_ÜBERSICHT)** - Vollständige Übersicht aller Tools
+- **[TOOLS_ÜBERSICHT](tools/TOOLS_ÜBERSICHT)** - Vollständige Übersicht aller Tools
 
 ---
 
@@ -142,6 +140,7 @@ Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 
 ### Projekt-Beispiele
 Siehe [examples/](../../examples/) für vollständige Beispiel-Projekte:
+- **[System Diagnosis](system-diagnose)** ✅ (Neu in 3.1.0) - Umfassendes System Monitoring und Security Checks (2,372 LoC)
 - **[01-hello-api](../../examples/01-hello-api/)** - Einfaches Einstiegsbeispiel
 - **[02-llm-chat](../../examples/02-llm-chat/)** - LLM-Integration
 - **[05-ultimate-showcase](../../examples/05-ultimate-showcase/)** - Alle Features
@@ -152,8 +151,8 @@ Siehe [examples/](../../examples/) für vollständige Beispiel-Projekte:
 ## 🔍 Sprache
 
 ### Sprachspezifikation
-- **[Language Specification](Language-specification)** - Vollständige Sprachspezifikation
-- **[Basics](Language-basics)** - Grundlagen der Sprache
+- **[Language Specification](language/specification)** - Vollständige Sprachspezifikation
+- **[Basics](language/basics)** - Grundlagen der Sprache
 
 ---
 
@@ -175,7 +174,7 @@ Siehe [examples/](../../examples/) für vollständige Beispiel-Projekte:
 
 ## 🆘 Hilfe & Support
 
-- **[Getting Started](Guide-getting-started)** - Erste Schritte
+- **[Getting Started](guides/getting-started)** - Erste Schritte
 - **[Häufige Probleme](guides/getting-started.md#häufige-probleme)** - Lösungen für häufige Probleme
 - **[Forum & Support](https://forum.birdapi.de/forum/)** - Community-Support
 - **[GitHub Issues](https://github.com/SkyliteDesign/velinscript/issues)** - Bug Reports
@@ -186,9 +185,9 @@ Siehe [examples/](../../examples/) für vollständige Beispiel-Projekte:
 ## 📝 Beitragen
 
 - **[CONTRIBUTING.md](../../CONTRIBUTING)** - Wie man beiträgt
-- **[Plugin Development](Guide-plugin-development)** - Plugin-Entwicklung
+- **[Plugin Development](guides/plugin-development)** - Plugin-Entwicklung
 
 ---
 
-**Letzte Aktualisierung:** 2026-01-30  
+**Letzte Aktualisierung:** 2026-02-02  
 **Version:** 3.1.0

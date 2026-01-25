@@ -1,4 +1,4 @@
-﻿# Tutorial 8: Intelligence Features nutzen
+# Tutorial 8: Intelligence Features nutzen
 
 VelinScript 2.5.0 führt eine Reihe von "Intelligence"-Features ein, die dich beim Schreiben, Dokumentieren, Testen und Optimieren von Code unterstützen. In diesem Tutorial lernst du, wie du diese mächtigen Werkzeuge einsetzt.
 
@@ -182,7 +182,6 @@ Mit diesen Tools verschiebt sich deine Rolle vom "Code-Schreiber" zum "Architekt
 
 **Neu in Version 2.5**: Alle Intelligence-Features sind vollständig implementiert und produktionsreif ✅
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

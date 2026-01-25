@@ -1,4 +1,4 @@
-﻿# Erweiterte Pattern Matching
+# Erweiterte Pattern Matching
 
 VelinScript unterstützt erweiterte Pattern Matching mit Guards, Range Patterns, Destructuring und mehr.
 
@@ -139,7 +139,6 @@ match (value) {
 - Destructure Structs für bessere Lesbarkeit
 - Verwende Wildcard als Fallback
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

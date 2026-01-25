@@ -1,4 +1,4 @@
-﻿# Closure/Lambda Functions
+# Closure/Lambda Functions
 
 VelinScript unterstützt Lambda Functions (Closures) für funktionale Programmierung.
 
@@ -83,7 +83,6 @@ let result = addFive(3); // 8
 - Kombiniere Lambdas mit Collections für funktionale Programmierung
 - Nutze Type Inference wo möglich
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

@@ -1,4 +1,4 @@
-﻿# Standard Library API Reference
+# Standard Library API Reference
 
 VelinScript provides a rich standard library for common tasks. Version 3.1.0 includes 50+ modules with over 200+ functions.
 
@@ -960,7 +960,6 @@ let user = db.find(User, "123");
 cache.set("user:123", user);
 ```
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

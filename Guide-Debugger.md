@@ -1,4 +1,4 @@
-﻿# VelinScript Debugger Tutorial
+# VelinScript Debugger Tutorial
 
 Der VelinScript Debugger ermöglicht es, VelinScript-Programme direkt in VS Code zu debuggen.
 
@@ -196,7 +196,6 @@ fn main(): void {
 - Stelle sicher, dass die Variablen im aktuellen Scope sind
 - Prüfe, ob die Variablen initialisiert wurden
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

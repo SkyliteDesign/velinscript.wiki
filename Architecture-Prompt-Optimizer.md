@@ -1,4 +1,4 @@
-﻿# Prompt Optimizer - 90%+ Token-Ersparnis
+# Prompt Optimizer - 90%+ Token-Ersparnis
 
 **Version:** 3.0.1 / 3.1.0  
 **Status:** ✅ Vollständig implementiert  
@@ -176,7 +176,6 @@ System-Prompts werden gecached und wiederverwendet:
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.0.1
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

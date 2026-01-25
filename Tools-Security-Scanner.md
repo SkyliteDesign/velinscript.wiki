@@ -1,4 +1,4 @@
-﻿# VelinScript Security Scanner
+# VelinScript Security Scanner
 
 Der VelinScript Security Scanner analysiert Code auf Security-Vulnerabilities und Sicherheitsprobleme.
 
@@ -371,7 +371,6 @@ Für Integration in andere Tools.
 - Prüfe, ob Dependencies installiert sind
 - Prüfe Internet-Verbindung für Audit-Datenbanken
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

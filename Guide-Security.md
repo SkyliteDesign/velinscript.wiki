@@ -1,4 +1,4 @@
-﻿# Tutorial 3: Security
+# Tutorial 3: Security
 
 Lerne, wie du Security in VelinScript implementierst.
 
@@ -124,7 +124,6 @@ fn deleteUser(id: string): void {
 
 - [Tutorial 4: Database](tutorial-4-database) - Database Integration
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

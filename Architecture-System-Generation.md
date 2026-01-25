@@ -1,4 +1,4 @@
-﻿# System-Generierung (Version 3.1)
+# System-Generierung (Version 3.1)
 
 **Version:** 3.1.0  
 **Status:** ✅ Vollständig implementiert
@@ -217,7 +217,6 @@ fn chat(message: string): string {
 - [Infrastructure as Code](./infrastructure)
 - [Component Templates](../api/templates)
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

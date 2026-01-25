@@ -1,4 +1,4 @@
-﻿# Tutorial 4: Database Integration
+# Tutorial 4: Database Integration
 
 Lerne, wie du Datenbanken mit VelinScript verwendest.
 
@@ -102,7 +102,6 @@ fn deleteUser(id: string): void {
 - [API Documentation](../api/) - Vollständige API-Referenz
 - [Language Specification](../language/specification) - Sprach-Spezifikation
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

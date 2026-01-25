@@ -1,4 +1,4 @@
-﻿# String Interpolation in VelinScript
+# String Interpolation in VelinScript
 
 VelinScript unterstützt String Interpolation mit Format-Strings, ähnlich wie Python oder Rust.
 
@@ -175,7 +175,6 @@ fn createError(operation: string, error: string): string {
 }
 ```
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

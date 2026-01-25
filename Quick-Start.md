@@ -1,4 +1,4 @@
-﻿# 🚀 VelinScript Quick Start
+# 🚀 VelinScript Quick Start
 
 **5 Minuten bis zu deinem ersten API-Endpoint!**
 
@@ -108,7 +108,6 @@ Siehe [API-Keys Setup](docs/guides/api-keys-setup) für Details.
 
 **Version:** 3.1.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

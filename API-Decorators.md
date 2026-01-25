@@ -1,4 +1,4 @@
-﻿# API Documentation - Decorators
+# API Documentation - Decorators
 
 Decorators sind Metadaten, die Funktionen annotieren und deren Verhalten steuern.
 
@@ -391,7 +391,6 @@ Die generierte Spec enthält:
 
 Siehe [OpenAPI Documentation](openapi) für Details.
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

@@ -1,4 +1,4 @@
-﻿# VelinScript Code Formatter
+# VelinScript Code Formatter
 
 Der VelinScript Code Formatter sorgt für konsistente Code-Formatierung in Ihren Projekten. Er ist direkt in den Compiler integriert und kann über die CLI oder die VS Code Extension verwendet werden.
 
@@ -295,7 +295,6 @@ find . -name "*.velin" -not -path "./target/*" -exec velin format -i {} --in-pla
 - [Linter](linter) - Code-Qualitätsprüfung
 - [AutoFix](auto-repair) - Automatische Fehlerkorrektur
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

@@ -1,4 +1,4 @@
-﻿# Erweiterte Themen in VelinScript
+# Erweiterte Themen in VelinScript
 
 VelinScript ist mehr als nur eine Sprache für Web-APIs. Sie bietet mächtige Werkzeuge für Systemprogrammierung, Modularisierung und Erweiterbarkeit. Dieses Handbuch richtet sich an fortgeschrittene Entwickler, die das volle Potenzial der Plattform ausschöpfen möchten.
 
@@ -294,7 +294,6 @@ Ihr Paket ist dann sofort über die zentrale Registry verfügbar.
 
 *Ende des Advanced-Guides. Sie haben nun einen tiefen Einblick in die Systemarchitektur von VelinScript.*
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

@@ -1,4 +1,4 @@
-﻿# Getting Started mit VelinScript
+# Getting Started mit VelinScript
 
 Willkommen bei VelinScript! Diese Anleitung führt dich durch die ersten Schritte.
 
@@ -209,7 +209,11 @@ export PATH=$PATH:$(pwd)/target/release
 
 **Hinweis:** Der Binary heißt `velin-compiler` (oder `velin-compiler.exe` auf Windows), aber der Befehl ist `velin`. Stelle sicher, dass der Binary im PATH ist oder erstelle einen Alias/Symlink.
 
-### Type Errors
+### Fehlerbehandlung ✅ (Verbessert in 3.1.0)
+
+Der VelinScript Compiler bietet umfassende Fehlerbehandlung mit intelligenten Lösungsvorschlägen:
+
+#### Type Errors
 
 Nutze `velin check` um Type-Fehler zu finden:
 
@@ -217,11 +221,55 @@ Nutze `velin check` um Type-Fehler zu finden:
 velin check -i main.velin
 ```
 
-### Parsing Errors
+**Beispiel-Ausgabe:**
+```
+❌ Type error: Type mismatch at line 12, column 15
+📁 Datei: main.velin
+📍 Position: Zeile 12, Spalte 15
+
+💡 Did you mean: 'length'?
+💡 Beispiel für explizite Typ-Annotation:
+   let x: number = 42;
+   let name: string = "John";
+
+🔧 Lösungsvorschläge:
+   - Prüfe die Typen deiner Variablen
+   - Nutze explizite Typ-Annotationen bei Unsicherheit
+   - Siehe: docs/guides/tutorial-1-basics.md
+```
+
+#### Parsing Errors
 
 Prüfe die Syntax in der Language Specification.
 
+**Beispiel-Ausgabe:**
+```
+❌ Parse error: Unexpected token at line 5, column 10
+📁 Datei: main.velin
+📍 Position: Zeile 5, Spalte 10
+
+💡 Did you mean: 'fn'?
+💡 Tip: Function declarations use 'fn', not 'function'
+   Beispiel: fn myFunction(): string { return "hello"; }
+
+🔧 Lösungsvorschläge:
+   - Prüfe auf fehlende oder überflüssige Klammern
+   - Nutze 'velin check --autofix' für automatische Korrekturen
+   - Siehe: docs/language/specification.md
+```
+
+### Weitere Fehlertypen ✅ (Neu in 3.1.0)
+
+Der Compiler bietet jetzt intelligente Lösungsvorschläge für alle Fehlertypen:
+
+- **CodeGen Errors** - Code-Generierungsfehler mit spezifischen Hinweisen
+- **IO Errors** - Datei-/IO-Fehler mit Berechtigungs- und Pfad-Hinweisen
+- **Validation Errors** - Validierungsfehler mit Feld-spezifischen Tipps
+- **Config Errors** - Konfigurationsfehler mit JSON-Syntax-Hilfen
+- **Internal Errors** - Interne Compiler-Fehler mit Bug-Report-Hinweisen
+
+**Siehe:** [Fehlerbehandlung & Lösungsvorschläge](../architecture/error-handling) ✅ (Neu in 3.1.0) für vollständige Dokumentation.
 
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

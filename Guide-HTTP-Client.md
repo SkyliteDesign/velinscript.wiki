@@ -1,4 +1,4 @@
-﻿# HTTP Client Library
+# HTTP Client Library
 
 VelinScript bietet eine vollständige HTTP Client Library für API-Aufrufe.
 
@@ -111,7 +111,6 @@ let response = await client.getWithRetry(
 - Setze angemessene Timeouts
 - Verwende Headers für Authentication
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

@@ -1,4 +1,4 @@
-﻿# Tutorial 2: REST API Entwicklung
+# Tutorial 2: REST API Entwicklung
 
 Lerne, wie du REST APIs mit VelinScript entwickelst.
 
@@ -199,7 +199,6 @@ Die Antwort enthält die berechneten USD-Werte je Coin und die Gesamtsumme.
 - [Tutorial 3: Security](tutorial-3-security) - Security Features
 - [Tutorial 4: Database](tutorial-4-database) - Database Integration
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

@@ -1,4 +1,4 @@
-﻿# KI-Compiler-Passes (Version 3.0.1 / 3.1.0)
+# KI-Compiler-Passes (Version 3.0.1 / 3.1.0)
 
 **Version:** 3.0.1 / 3.1.0  
 **Status:** ✅ Vollständig implementiert
@@ -228,7 +228,6 @@ Wenn kein LLMClient konfiguriert ist, nutzen die Passes heuristische Analysen:
 - [System Generator](./system-generation)
 - [Parallelization](./parallelization)
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

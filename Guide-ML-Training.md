@@ -1,4 +1,4 @@
-﻿# ML Model Training in VelinScript
+# ML Model Training in VelinScript
 
 VelinScript bietet native Unterstützung für Machine Learning Model Training mit ONNX Runtime und TensorFlow.
 
@@ -221,7 +221,6 @@ let service = TrainingService.new();
 // service.metrics.get_metrics() für alle Metrics
 ```
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

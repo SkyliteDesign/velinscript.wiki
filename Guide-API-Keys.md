@@ -1,4 +1,4 @@
-﻿# 🔑 API-Keys Konfiguration
+# 🔑 API-Keys Konfiguration
 
 Diese Anleitung zeigt dir, wie du API-Keys für LLM-Features und andere externe Services konfigurierst.
 
@@ -221,7 +221,6 @@ fn chat(message: string): string {
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.1.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

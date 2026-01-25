@@ -1,4 +1,4 @@
-﻿# Framework-Integration in VelinScript
+# Framework-Integration in VelinScript
 
 **Version:** 3.0.0  
 **Status:** ✅ Vollständig implementiert
@@ -369,7 +369,6 @@ async fn get_users_handler() -> impl IntoResponse {
 **Letzte Aktualisierung:** 2026-02-01  
 **Version:** 3.0.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

@@ -1,4 +1,4 @@
-﻿# Hot Reload & Development Server
+# Hot Reload & Development Server
 
 Die Entwicklererfahrung (DX) steht bei VelinScript im Fokus. Das `velin-hot-reload` Tool ermöglicht extrem schnelle Feedback-Zyklen, indem es Code-Änderungen sofort kompiliert und die laufende Anwendung aktualisiert.
 
@@ -130,7 +130,6 @@ Die VelinScript VS Code Extension nutzt `velin-hot-reload` im Hintergrund.
 └─────────────────────────────────────────────────────────┘
 ```
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

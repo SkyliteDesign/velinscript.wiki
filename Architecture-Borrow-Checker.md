@@ -1,4 +1,4 @@
-﻿# Borrow Checker - Ownership & Borrowing System
+# Borrow Checker - Ownership & Borrowing System
 
 **Version:** 3.0.1 / 3.1.0  
 **Status:** ✅ Vollständig implementiert  
@@ -150,7 +150,6 @@ Der Borrow Checker ist vollständig in den Type Checker integriert:
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.0.1
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

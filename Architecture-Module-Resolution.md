@@ -1,4 +1,4 @@
-﻿# Modul-Auflösung in VelinScript
+# Modul-Auflösung in VelinScript
 
 **Version:** 2.5.0  
 **Status:** ✅ Vollständig implementiert
@@ -162,7 +162,6 @@ Wenn ein Modul nicht gefunden wird:
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 2.5.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

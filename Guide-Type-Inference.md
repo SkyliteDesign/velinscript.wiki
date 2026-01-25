@@ -1,4 +1,4 @@
-﻿# Type-Inference und Code-Ordering Tutorial
+# Type-Inference und Code-Ordering Tutorial
 
 **Version:** 3.1.0  
 **Für:** Entwickler, die die neuen Type-Inference und Code-Ordering Features nutzen möchten
@@ -320,7 +320,6 @@ use services;
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.1.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

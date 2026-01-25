@@ -1,4 +1,4 @@
-﻿# Debugging in VelinScript
+# Debugging in VelinScript
 
 Der VelinScript Debugger (`velin-debugger`) ist ein vollwertiger DAP (Debug Adapter Protocol) Server. Das bedeutet, er integriert sich nahtlos in moderne IDEs wie VS Code, NeoVim oder IntelliJ, ohne dass spezielle Plugins nötig sind (abgesehen von der Basis-Integration).
 
@@ -163,7 +163,6 @@ VelinScript mappt die Dateipfade automatisch, sodass Sie lokal Breakpoints setze
 └─────────────────────────────────────────────────────────┘
 ```
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

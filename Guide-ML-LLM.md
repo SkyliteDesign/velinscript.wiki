@@ -1,4 +1,4 @@
-﻿# Tutorial 7: ML/LLM Integration
+# Tutorial 7: ML/LLM Integration
 
 Lerne, wie du KI/ML-Features in VelinScript verwendest.
 
@@ -169,7 +169,6 @@ let evalResult = training.evaluate_model("my_model", testData);
 - [API Documentation](../api/) - Vollständige API-Referenz
 - [Language Specification](../language/specification) - Sprach-Spezifikation
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

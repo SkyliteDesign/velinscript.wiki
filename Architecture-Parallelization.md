@@ -1,4 +1,4 @@
-﻿# Automatische Parallelisierung - VelinScript 3.0/3.1
+# Automatische Parallelisierung - VelinScript 3.0/3.1
 
 **Version:** 3.0.0 / 3.1.0  
 **Status:** ✅ Vollständig implementiert  
@@ -466,7 +466,6 @@ fn sum_squares(numbers: Vec<f32>) -> f32 {
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.0.0 / 3.1.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

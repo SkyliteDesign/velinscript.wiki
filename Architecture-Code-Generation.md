@@ -1,4 +1,4 @@
-﻿# Code-Generierung in VelinScript
+# Code-Generierung in VelinScript
 
 **Version:** 3.1.0  
 **Status:** ✅ Vollständig implementiert
@@ -178,7 +178,6 @@ velin open-api -i main.velin -o api.json
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.1.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

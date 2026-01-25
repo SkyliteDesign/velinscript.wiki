@@ -1,4 +1,4 @@
-﻿# VelinScript Sprachgrundlagen
+# VelinScript Sprachgrundlagen
 
 Willkommen zum umfassenden Handbuch für die VelinScript-Sprachgrundlagen. VelinScript ist eine moderne, statisch typisierte Programmiersprache, die entwickelt wurde, um die Lücke zwischen High-Level-Skriptsprachen (wie Python oder TypeScript) und performanten Systemprogrammiersprachen (wie Rust) zu schließen. Sie kombiniert eine ausdrucksstarke Syntax mit strikter Typsicherheit und einer mächtigen Standardbibliothek.
 
@@ -512,7 +512,6 @@ Um sauberen und performanten VelinScript-Code zu schreiben, beachten Sie folgend
 
 *Ende der Sprachgrundlagen-Dokumentation. Für tiefergehende Informationen zu spezifischen APIs lesen Sie bitte die entsprechenden Backend- oder Security-Guides.*
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

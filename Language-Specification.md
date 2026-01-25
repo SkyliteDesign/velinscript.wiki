@@ -1,4 +1,4 @@
-﻿# VelinScript Language Specification
+# VelinScript Language Specification
 
 Version 3.1.0
 
@@ -31,9 +31,6 @@ VelinScript ist eine moderne Programmiersprache für KI-APIs. Sie kombiniert die
 **Neu in Version 3.1.0**: 
 - Multi-Target Compilation (Rust, PHP, Python, TypeScript, JavaScript, Go, Java, C#)
 - Erweiterte GPU-Acceleration und SIMD Vectorization
-- **Full 'in' Operator Support** für Membership Testing (List, Map, String)
-- **System Diagnosis Module** für Systemmonitoring und Sicherheitsprüfungen (2,372 LoC)
-- **Intelligente Fehlerbehandlung** mit automatischen Lösungsvorschlägen für alle Fehlertypen
 
 ## Design-Prinzipien
 
@@ -178,6 +175,42 @@ null
 - `&&` - Und
 - `||` - Oder
 - `!` - Nicht
+
+#### Membership Operator
+
+- `in` - Prüft, ob ein Element in einer Collection enthalten ist
+
+**Unterstützte Typen für rechten Operanden:**
+- `List<T>` - Listenelemente
+- `Map<K, V>` - Schlüssel
+- `string` - Teilstrings
+
+**Beispiele:**
+
+```velin
+// Mit Liste
+let colors = ["rot", "grün", "blau"]
+if "rot" in colors { print("Farbe gefunden") }
+
+// Mit Map
+let users = { "alice": 25, "bob": 30 }
+if "alice" in users { print("Benutzer existiert") }
+
+// Mit String
+if "ll" in "Hallo" { print("Substring gefunden") }
+
+// Mit Try-Catch
+try {
+    let value = getUserValue()
+    if value in validValues { print("Gültig") }
+} catch err { print("Fehler") }
+```
+
+**Code-Generierung:**
+- **Rust:** `.contains(&value)`
+- **Python:** `in`
+- **PHP:** `in_array()`
+- **JavaScript:** `in`
 
 #### Zuweisungsoperatoren
 
@@ -1162,7 +1195,6 @@ let [mut] name[: type] = value;
 - Compile-time Evaluation
 - Advanced Type System Features
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

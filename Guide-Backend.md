@@ -1,4 +1,4 @@
-﻿# APIs & Backend Entwicklung mit VelinScript
+# APIs & Backend Entwicklung mit VelinScript
 
 VelinScript wurde entwickelt, um die Erstellung moderner, skalierbarer Backend-Services so einfach wie möglich zu machen, ohne dabei Kompromisse bei der Performance einzugehen. Durch die tiefe Integration von Web-Server, Datenbankzugriff und Validierung in die Sprache selbst können Sie mit extrem wenig Boilerplate-Code produktive Anwendungen schreiben.
 
@@ -457,7 +457,6 @@ Das Ergebnis ist ein voll funktionsfähiger REST-Server mit Datenbankanbindung, 
 
 *Ende des Backend-Guides. Für Informationen zur Absicherung Ihrer API lesen Sie den [Sicherheits-Guide](security).*
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

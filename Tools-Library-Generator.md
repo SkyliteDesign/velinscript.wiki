@@ -1,4 +1,4 @@
-﻿# VelinScript Bibliotheks-Generator
+# VelinScript Bibliotheks-Generator
 
 **Version:** 1.0.0  
 **Status:** ✅ Vollständig implementiert  
@@ -86,7 +86,6 @@ Siehe [tools/library-generator/README.md](../../tools/library-generator/README) 
 - [Bibliotheks-Generator Plan](../../bauplan/BIBLIOTHEKS_GENERATOR_PLAN)
 - [Standardbibliothek Übersicht](../../bauplan/STANDARDBIBLIOTHEK_ÜBERSICHT)
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

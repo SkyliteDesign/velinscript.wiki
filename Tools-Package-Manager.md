@@ -1,4 +1,4 @@
-﻿# VelinScript Package Manager (velin-pkg)
+# VelinScript Package Manager (velin-pkg)
 
 Der VelinScript Package Manager verwaltet Dependencies und Packages für VelinScript-Projekte.
 
@@ -389,7 +389,6 @@ my-package/
 | Dev Dependencies | ✅ | ✅ | ✅ |
 | Features | ✅ | ❌ | ✅ |
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

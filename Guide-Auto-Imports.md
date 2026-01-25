@@ -1,4 +1,4 @@
-﻿# Auto-Import Management
+# Auto-Import Management
 
 VelinScript LSP Server unterstützt automatisches Import-Management für bessere Developer Experience.
 
@@ -71,7 +71,6 @@ Die Auto-Import Features sind standardmäßig aktiviert. In zukünftigen Version
 2. **Code Actions nutzen** - Nutze Quick Fixes für fehlende Imports
 3. **Manuelle Kontrolle** - Prüfe automatisch hinzugefügte Imports
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

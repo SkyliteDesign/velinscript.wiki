@@ -1,4 +1,4 @@
-﻿# OpenAPI Integration
+# OpenAPI Integration
 
 VelinScript kann automatisch OpenAPI Specifications aus deinem Code generieren.
 
@@ -84,7 +84,6 @@ Die generierte OpenAPI Spec kann verwendet werden für:
 - API Testing
 - API Gateway Configuration
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

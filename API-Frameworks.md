@@ -1,4 +1,4 @@
-﻿# Framework-Übersicht
+# Framework-Übersicht
 
 VelinScript unterstützt moderne Web-Frameworks in **Rust**, **PHP** und **Python**.
 
@@ -54,7 +54,6 @@ In `velin.config.json`:
 }
 ```
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

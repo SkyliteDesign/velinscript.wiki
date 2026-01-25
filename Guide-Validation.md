@@ -1,4 +1,4 @@
-﻿# Tutorial 5: Input Validation
+# Tutorial 5: Input Validation
 
 Lerne, wie du Input Validation in VelinScript implementierst.
 
@@ -70,7 +70,6 @@ fn createProduct(name: string, price: number, sku: string): Product {
 - [Tutorial 6: Authentication](tutorial-6-authentication) - JWT/OAuth2
 - [Tutorial 7: ML Integration](tutorial-7-ml) - KI/ML Features
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

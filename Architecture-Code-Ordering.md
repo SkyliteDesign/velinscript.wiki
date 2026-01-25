@@ -1,4 +1,4 @@
-﻿# CodeOrderingPass - Automatische Code-Sortierung
+# CodeOrderingPass - Automatische Code-Sortierung
 
 **Version:** 3.1.0  
 **Status:** ✅ Vollständig implementiert  
@@ -550,7 +550,6 @@ if let Some(ref program) = context.program {
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.1.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

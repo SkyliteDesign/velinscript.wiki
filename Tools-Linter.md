@@ -1,4 +1,4 @@
-﻿# VelinScript Linter
+# VelinScript Linter
 
 Der VelinScript Linter analysiert Code auf Qualität, Best Practices und potenzielle Probleme.
 
@@ -227,7 +227,6 @@ Der Linter ist automatisch in der VS Code Extension integriert. Probleme werden 
 - Ignoriere große Verzeichnisse (z.B. `target/`, `vendor/`)
 - Führe Linting nur auf geänderten Dateien aus
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

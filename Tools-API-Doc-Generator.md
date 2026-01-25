@@ -1,4 +1,4 @@
-﻿# API Documentation Generator
+# API Documentation Generator
 
 Eine gute API ist nur so gut wie ihre Dokumentation. VelinScript automatisiert diesen Prozess vollständig, indem es Ihre Code-Struktur, Typen und Kommentare analysiert und daraus eine interaktive OpenAPI (Swagger) Dokumentation generiert.
 
@@ -173,7 +173,6 @@ Dies ist extrem nützlich für interne APIs, da die Dokumentation immer synchron
 └─────────────────────────────────────────────────────────┘
 ```
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

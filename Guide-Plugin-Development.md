@@ -1,4 +1,4 @@
-﻿# 🔌 VelinScript Plugin-Entwicklung
+# 🔌 VelinScript Plugin-Entwicklung
 
 Eine vollständige Anleitung zum Erstellen von Plugins und Tools für VelinScript 2.0.
 
@@ -823,7 +823,6 @@ fn metrics_command(input: PathBuf, format: Option<String>) -> Result<()> {
 
 **Viel Erfolg beim Plugin-Entwickeln! 🚀**
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

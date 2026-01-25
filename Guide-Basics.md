@@ -1,4 +1,4 @@
-﻿# Tutorial 1: VelinScript Basics
+# Tutorial 1: VelinScript Basics
 
 Dieses Tutorial führt dich durch die Grundlagen von VelinScript.
 
@@ -171,7 +171,6 @@ let host = config["host"];
 - [Tutorial 4: Database](tutorial-4-database) - Database Integration
 - [Tutorial 8: Intelligence](tutorial-8-intelligence) - AutoDoc, AutoTest & mehr
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

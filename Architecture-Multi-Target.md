@@ -1,4 +1,4 @@
-﻿# Multi-Target Compilation - VelinScript 3.1.0
+# Multi-Target Compilation - VelinScript 3.1.0
 
 **Version:** 3.1.0  
 **Status:** ✅ Vollständig implementiert  
@@ -528,7 +528,6 @@ Achte auf Typ-Mapping-Unterschiede:
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.1.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

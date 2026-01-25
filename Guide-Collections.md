@@ -1,4 +1,4 @@
-﻿# Collections Library
+# Collections Library
 
 VelinScript bietet eine umfangreiche Collections Library mit List, Map und Set.
 
@@ -115,7 +115,6 @@ let difference = set1.difference(set2);
 - Verwende `Set` für eindeutige Werte
 - Nutze `Map` für Key-Value-Zuordnungen
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

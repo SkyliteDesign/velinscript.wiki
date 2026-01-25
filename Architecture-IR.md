@@ -1,4 +1,4 @@
-﻿# Intermediate Representation (IR) - VelinScript 3.0.1
+# Intermediate Representation (IR) - VelinScript 3.0.1
 
 **Version:** 3.0.1 / 3.1.0  
 **Status:** ✅ Vollständig implementiert  
@@ -228,7 +228,6 @@ Die IR ist vollständig in die Compiler-Pipeline integriert:
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.0.1
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

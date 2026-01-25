@@ -1,4 +1,4 @@
-﻿# VS Code Extension für VelinScript
+# VS Code Extension für VelinScript
 
 **Version:** 3.1.0  
 **Status:** ✅ Vollständig implementiert
@@ -246,7 +246,6 @@ code --install-extension velinscript-0.1.0.vsix
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 2.5.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

@@ -1,15 +1,15 @@
-﻿# Navigation
+# Navigation
 
-## Schnellstart
+## 🚀 Schnellstart
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Quick Start](Quick-Start)
 
-## Sprache
+## 📋 Sprache
 - [Language Specification](Language-Specification)
 - [Language Basics](Language-Basics)
 
-## Architektur
+## 🏛️ Architektur
 - [Compiler Architecture](Architecture-Compiler)
 - [Pass-Verlauf](Architecture-Pass-Verlauf)
 - [Type Inference](Architecture-Type-Inference)
@@ -25,7 +25,7 @@
 - [Prompt Optimizer](Architecture-Prompt-Optimizer)
 - [System Generation](Architecture-System-Generation)
 
-## Guides
+## 📖 Guides
 - [Basics](Guide-Basics)
 - [APIs](Guide-APIs)
 - [Security](Guide-Security)
@@ -45,9 +45,6 @@
 - [Vektor-Datenbanken](Guide-Vektor-Datenbanken)
 - [CLI Reference](Guide-CLI-Reference)
 - [API Keys Setup](Guide-API-Keys)
-- [System Diagnosis](Guide-system-diagnosis) ✅ **NEU in 3.1.0**
-- [Error Handling](Guide-error-handling) ✅ **NEU in 3.1.0**
-- [Membership Operator](Guide-membership-operator) ✅ **NEU in 3.1.0**
 - [Advanced](Guide-Advanced)
 - [Backend](Guide-Backend)
 - [Security Best Practices](Guide-Security-Best-Practices)
@@ -55,7 +52,7 @@
 - [Auto Imports](Guide-Auto-Imports)
 - [Plugin Development](Guide-Plugin-Development)
 
-## Tools
+## 🛠️ Tools
 - [Tools Overview](Tools-Overview)
 - [VS Code Extension](Tools-VS-Code-Extension)
 - [Auto Repair](Tools-Auto-Repair)
@@ -68,7 +65,7 @@
 - [API Doc Generator](Tools-API-Doc-Generator)
 - [Library Generator](Tools-Library-Generator)
 
-## API Reference
+## 📚 API Reference
 - [Standard Library](API-Standard-Library)
 - [Decorators](API-Decorators)
 - [Frameworks](API-Frameworks)

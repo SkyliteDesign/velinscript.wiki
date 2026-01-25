@@ -1,4 +1,4 @@
-﻿# Type-Inference System
+# Type-Inference System
 
 **Version:** 3.1.0  
 **Status:** ✅ Vollständig implementiert
@@ -275,7 +275,6 @@ Return Type
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.1.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

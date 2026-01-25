@@ -1,4 +1,4 @@
-﻿# Tutorial 6: Authentication & Authorization
+# Tutorial 6: Authentication & Authorization
 
 Lerne, wie du Authentication und Authorization in VelinScript implementierst.
 
@@ -120,7 +120,6 @@ fn oauthCallback(code: string, state: string): JWTToken {
 
 - [Tutorial 7: ML Integration](tutorial-7-ml) - KI/ML Features
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

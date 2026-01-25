@@ -1,4 +1,4 @@
-﻿# Vektor-Datenbanken - Semantische Suche & RAG
+# Vektor-Datenbanken - Semantische Suche & RAG
 
 **Version:** 3.1.0  
 **Status:** ✅ Vollständig dokumentiert
@@ -569,7 +569,6 @@ let apiKey = env.get("QDRANT_API_KEY");
 **Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.1.0
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**

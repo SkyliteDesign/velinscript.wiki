@@ -1,4 +1,4 @@
-﻿# KI & Machine Learning mit VelinScript
+# KI & Machine Learning mit VelinScript
 
 VelinScript ist eine der ersten Programmiersprachen, die "AI-Native" entwickelt wurde. Das bedeutet, dass der Zugriff auf große Sprachmodelle (LLMs), Vektor-Datenbanken und Machine-Learning-Workflows genauso einfach ist wie das Lesen einer Datei oder das Abfragen einer Datenbank.
 
@@ -323,7 +323,6 @@ let response = model.predict("Warum ist der Himmel blau?");
 
 *Ende des AI-Guides. VelinScript macht Sie zum AI-Engineer – bauen Sie etwas Großartiges!*
 
-
 ---
 
-**â† [ZurÃ¼ck zur Ãœbersicht](Home)**
+**← [Zurück zur Übersicht](Home)**
