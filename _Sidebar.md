@@ -45,6 +45,9 @@
 - [Vektor-Datenbanken](Guide-Vektor-Datenbanken)
 - [CLI Reference](Guide-CLI-Reference)
 - [API Keys Setup](Guide-API-Keys)
+- [System Diagnosis](Guide-system-diagnosis) ✅ **NEU in 3.1.0**
+- [Error Handling](Guide-error-handling) ✅ **NEU in 3.1.0**
+- [Membership Operator](Guide-membership-operator) ✅ **NEU in 3.1.0**
 - [Advanced](Guide-Advanced)
 - [Backend](Guide-Backend)
 - [Security Best Practices](Guide-Security-Best-Practices)

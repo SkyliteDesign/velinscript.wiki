@@ -29,6 +29,9 @@ Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 - **[Tutorial 7: ML/LLM](Guide-tutorial-7-ml)** - Machine Learning & LLM-Integration
 - **[Tutorial 8: Intelligence](Guide-tutorial-8-intelligence)** - VelinAutoDoc, VelinPipeline, @Flow
 - **[Type Inference & Code Ordering](Guide-tutorial-type-inference)** ✅ (Neu in 3.1.0) - Automatische Type-Inference und Code-Sortierung
+- **[System Diagnosis Module](Guide-system-diagnosis)** ✅ (Neu in 3.1.0) - Systemmonitoring und Sicherheitsprüfungen
+- **[Error Handling & Suggestions](Guide-error-handling)** ✅ (Neu in 3.1.0) - Intelligente Fehlerbehandlung mit Lösungsvorschlägen
+- **[Membership Operator (in)](Guide-membership-operator)** ✅ (Neu in 3.1.0) - Der 'in' Operator für Collections und Strings
 - **[ML Training](Guide-tutorial-ml-training)** - ML Model Training
 - **[VelinFlow](Guide-velin-flow)** - Transaktionales Flow-Management
 - **[API-Keys Setup](Guide-api-keys-setup)** - 🔑 API-Keys Konfiguration

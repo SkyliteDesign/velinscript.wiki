@@ -31,6 +31,9 @@ VelinScript ist eine moderne Programmiersprache für KI-APIs. Sie kombiniert die
 **Neu in Version 3.1.0**: 
 - Multi-Target Compilation (Rust, PHP, Python, TypeScript, JavaScript, Go, Java, C#)
 - Erweiterte GPU-Acceleration und SIMD Vectorization
+- **Full 'in' Operator Support** für Membership Testing (List, Map, String)
+- **System Diagnosis Module** für Systemmonitoring und Sicherheitsprüfungen (2,372 LoC)
+- **Intelligente Fehlerbehandlung** mit automatischen Lösungsvorschlägen für alle Fehlertypen
 
 ## Design-Prinzipien
 
