@@ -425,7 +425,7 @@ Wenn kein Framework spezifiziert ist, wählt VelinScript den besten Standard fü
 
 ## 7. Automatische System-Generierung
 
-**Neu in VelinScript 3.1**: Schreiben Sie keinen Boilerplate-Code mehr. Der **SystemGenerator** analysiert Ihre High-Level-Anforderungen und baut das komplette Backend für Sie.
+**Neu in VelinScript 3.1 / Fokus 3.5.0:** Der **SystemGenerator** erstellt stabile REST/Axum-Grundgerüste. Weitere Systemkomponenten wie Auth, Datenbank und AI werden je nach Bereich als Experimental geführt.
 
 ### Wie es funktioniert
 

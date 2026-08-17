@@ -554,58 +554,36 @@ async fn get_users() -> Result<Json<Vec<User>>, AppError> {
 
 ---
 
-## Fehlerbehandlung ✅ (Verbessert in 3.1.0)
+## Fehlerbehandlung
 
 ### Pass-Fehler
 
 Wenn ein Pass fehlschlägt:
 
 1. **AutoFixPass:** Fehler werden ignoriert (AutoFix ist optional)
-2. **ParserPass:** Compiler stoppt (kritischer Fehler) ✅
-3. **TypeCheckPass:** Compiler stoppt (kritischer Fehler) ✅ (Neu in 3.1.0)
-4. **CodegenPass:** Compiler stoppt (kritischer Fehler) ✅ (Neu in 3.1.0)
-5. **Andere Passes:** Fehler werden gesammelt, Compiler läuft weiter (außer bei kritischen Fehlern)
+2. **ParserPass:** Compiler stoppt (kritischer Fehler)
+3. **Andere Passes:** Fehler werden gesammelt, Compiler läuft weiter (außer bei kritischen Fehlern)
 
 ### Fehler-Aggregation
 
 Alle Fehler werden im `CompilationContext` gesammelt:
 
 ```rust
-context.errors      // Alle Fehler
-context.warnings    // Alle Warnungen (separat) ✅ (Neu in 3.1.0)
+context.errors  // Alle Fehler
+context.warnings  // Alle Warnungen
 ```
 
-**Zentrale API:**
-```rust
-context.add_error(CompilerError::parse_error(...));  // ✅ Neu
-context.add_warning("Deprecated function".to_string());  // ✅ Neu
-context.add_info("Optimization applied".to_string());  // ✅ Neu
-```
+### Fehler-Reporting
 
-### Fehler-Reporting mit Lösungsvorschlägen ✅ (Neu in 3.1.0)
-
-Am Ende der Kompilierung werden alle Fehler mit intelligenten Lösungsvorschlägen ausgegeben:
+Am Ende der Kompilierung werden alle Fehler ausgegeben:
 
 ```
-❌ Type error: Type mismatch at line 12, column 15
-📁 Datei: main.velin
-📍 Position: Zeile 12, Spalte 15
-
-💡 Did you mean: 'length'?
-💡 Beispiel für explizite Typ-Annotation:
-   let x: number = 42;
-   let name: string = "John";
-
-🔧 Lösungsvorschläge:
-   - Prüfe die Typen deiner Variablen
-   - Nutze explizite Typ-Annotationen bei Unsicherheit
-   - Siehe: docs/guides/tutorial-1-basics.md
-
-⚠️  Warning: Deprecated function
+Error: Type mismatch
+  at main.velin:12: let x: number = "hello";
+  
+Warning: Unused variable 'y'
   at main.velin:15: let y = 42;
 ```
-
-**Siehe auch:** [Fehlerbehandlung & Lösungsvorschläge](error-handling) ✅ (Neu in 3.1.0)
 
 ---
 
@@ -668,7 +646,7 @@ Die Pass-Reihenfolge ist kritisch:
 
 ---
 
-**Letzte Aktualisierung:** 2026-02-02  
+**Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.1.0
 
 ---

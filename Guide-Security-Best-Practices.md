@@ -10,7 +10,7 @@ Dieses Handbuch erklärt, wie Sie Ihre Anwendungen absichern, von der Benutzerau
 
 1.  [Authentifizierung & Autorisierung](#1-authentifizierung--autorisierung)
     *   [Authentifizierung mit `@Auth`](#authentifizierung-mit-auth)
-    *   [Rollenbasierte Zugriffskontrolle (RBAC)](#rollenbasierte-zugriffskontrolle-rbac)
+    *   [`@Role` (markiert geschützt)](#role-markiert-geschützt)
     *   [Attribute-Based Access Control (ABAC)](#attribute-based-access-control-abac)
     *   [Manuelle Token-Verwaltung](#manuelle-token-verwaltung)
 2.  [Schutz vor Angriffen](#2-schutz-vor-angriffen)
@@ -32,51 +32,30 @@ VelinScript integriert Authentifizierung direkt in das Web-Framework, um sicherz
 
 ### Authentifizierung mit `@Auth`
 
-Der einfachste Weg, einen Endpunkt zu schützen, ist der `@Auth`-Decorator. Er stellt sicher, dass ein gültiges JWT (JSON Web Token) oder Session-Cookie vorhanden ist.
+`@Auth` schützt Routen gezielt: Nur so markierte Endpunkte erhalten die Auth-Middleware. Ungeschützte Routen werden nicht versehentlich mitgeschützt.
+
+**3.5.0:** Der stabile Rust/Axum-Pfad prüft das Vorhandensein des `Authorization`-Headers (ohne Header: `401 Unauthorized`). JWT-basierte Tokenvalidierung ist nicht Teil des stabilen 3.5.0-Umfangs.
 
 ```velin
-use http
-use security
-
-@Controller("/api/profile")
-struct ProfileController {
-
-    // Dieser Endpunkt ist NUR für eingeloggte Benutzer erreichbar.
-    // VelinScript validiert das Token automatisch und extrahiert den Benutzer.
-    @Auth
-    @GET("/")
-    fn getProfile(user: User): User {
-        // 'user' wird automatisch injiziert
-        return user;
-    }
+@GET("/api/profile")
+@Auth
+fn get_profile(): string {
+    return "ok";
 }
 ```
 
-Wenn kein Token vorhanden oder ungültig ist, antwortet der Server automatisch mit `401 Unauthorized`.
+Ohne `Authorization`-Header: `401 Unauthorized`. Mit Header (z. B. `Bearer …`): Request erreicht den Handler (Header-Präsenz, keine Token-Validierung im Stable-Pfad).
 
-### Rollenbasierte Zugriffskontrolle (RBAC)
+### `@Role` (markiert geschützt)
 
-Oft reicht ein einfacher Login nicht aus; Sie müssen zwischen normalen Benutzern und Administratoren unterscheiden.
+`@Role("admin")` markiert eine Route ebenfalls als auth-pflichtig (Header-Präsenz). Anspruchsprüfung auf Rollen-Claims im Token liegt außerhalb des stabilen 3.5.0-Umfangs.
 
 ```velin
-@Controller("/api/admin")
-struct AdminController {
-
-    // Nur Benutzer mit der Rolle "admin" dürfen hier zugreifen
-    @Auth
-    @Role("admin")
-    @GET("/users")
-    fn listAllUsers(): List<User> {
-        return db.findAll(User);
-    }
-    
-    // Mehrere Rollen erlauben
-    @Auth
-    @Role("admin", "moderator")
-    @DELETE("/comments/:id")
-    fn deleteComment(@Path("id") id: string) {
-        db.delete(Comment, id);
-    }
+@GET("/api/admin")
+@Auth
+@Role("admin")
+fn admin_only(): string {
+    return "admin-ok";
 }
 ```
 
@@ -259,23 +238,19 @@ let sanitizer = PromptSanitizer::new();
 let safe_prompt = sanitizer.sanitize(user_input);
 ```
 
-### AI-Code-Sandbox
+### AI-Code-Validierung
 
-AI-generierter Code wird in einer isolierten Sandbox validiert:
-
-- **Erlaubte Funktionen:** Nur sichere Operationen (add, subtract, multiply, etc.)
-- **Verbotene Funktionen:** File-Operationen, System-Operationen, Network-Operationen
-- **Vollständige AST-Durchsuchung:** Rekursive Prüfung aller Statements und Expressions
+Optionaler Pass prüft KI-generierten Velin-Code **statisch** (erlaubte/verbotene Aufrufe, AST-Walk). Es handelt sich **nicht** um OS-/Container-Execution.
 
 **Beispiel:**
 ```rust
 let sandbox = AICodeSandbox::new();
-match sandbox.execute_safely(generated_code) {
+match sandbox.validate_only(generated_code) {
     Ok(result) if result.success => {
-        // Code ist sicher
+        // Statische Checks bestanden
     }
     _ => {
-        // Code wurde abgelehnt
+        // Code abgelehnt
     }
 }
 ```

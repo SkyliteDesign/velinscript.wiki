@@ -1,39 +1,49 @@
-# 🚀 VelinScript Quick Start
+# VelinScript / Velisch Quick Start (3.5.0)
 
-**5 Minuten bis zu deinem ersten API-Endpoint!**
+In wenigen Minuten zum ersten laufenden API-Endpoint.
+
+**Velisch** ist die Sprache, **VelinScript** der Compiler (`velin`). Einstieg: [velisch.info](https://velisch.info) · Core: [GitHub velinscript](https://github.com/SkyliteDesign/velinscript).
+
+VelinScript 3.5.0 konzentriert sich auf den stabilen API-Entwicklungsweg mit Rust/Axum. Weitere Funktionen wie zusätzliche Target-Runtimes, erweiterte Authentifizierung, AI-Sandbox-Ausführung und weitere Runtime-Module befinden sich außerhalb dieses 3.5.0-Stable-Umfangs.
 
 ---
 
-## Schritt 1: Projekt erstellen
+## Schritt 1: Installieren
 
-```bash
-# Beide Befehle funktionieren:
-velin new my-api
-# oder
-velin init my-api
+Windows (Beispiel: lokales Prefix):
 
-cd my-api
+```powershell
+.\install.ps1 -Prefix "$PWD\bin" -SourceRepo "."
+$env:PATH = "$PWD\bin;$env:PATH"
+velin --version
 ```
 
 ---
 
-## Schritt 2: Code schreiben
+## Schritt 2: Projekt erstellen
 
-Öffne `main.velin` und schreibe:
+```bash
+velin new my-api
+cd my-api
+```
+
+Das erzeugt `main.velin`, `Cargo.toml` und ein lauffähiges `src/main.rs`.
+
+---
+
+## Schritt 3: Code anpassen (optional)
 
 ```velin
 @GET("/api/hello")
 fn hello(): string {
-    return "Hello, VelinScript! 🚀";
+    return "Hello, VelinScript!";
 }
 ```
 
----
-
-## Schritt 3: Kompilieren
+Nach Änderungen neu kompilieren:
 
 ```bash
-velin compile -i main.velin -o main.rs
+velin compile -i main.velin -o src/main.rs
 ```
 
 ---
@@ -46,67 +56,21 @@ velin check -i main.velin
 
 ---
 
-## Schritt 5: Ausführen
+## Schritt 5: Starten
 
 ```bash
-# Rust-Code kompilieren
-cd ..
-cargo build --release --manifest-path my-api/Cargo.toml
-
-# Ausführen
-cargo run --release --manifest-path my-api/Cargo.toml
+cargo run
 ```
 
----
-
-## 🎉 Fertig!
-
-Deine API läuft jetzt auf `http://localhost:8080/api/hello`
+Dann: `GET http://127.0.0.1:3000/api/hello` (oder `PORT=18080 cargo run`).
 
 ---
 
-## 🔑 Mit LLM-Features?
+## Mehr erfahren
 
-1. **API-Key setzen:**
-   ```bash
-   # Windows
-   $env:OPENAI_API_KEY = "sk-..."
-   
-   # Linux/Mac
-   export OPENAI_API_KEY="sk-..."
-   ```
-
-2. **Code erweitern:**
-   ```velin
-   @POST("/api/chat")
-   fn chat(message: string): string {
-       let llm = LLMClient.new("openai", config.get_env("OPENAI_API_KEY", ""));
-       return await llm.generate(message);
-   }
-   ```
-
-Siehe [API-Keys Setup](docs/guides/api-keys-setup) für Details.
-
----
-
-## 📚 Nächste Schritte
-
-- **[Getting Started Guide](docs/guides/getting-started)** - Vollständige Anleitung
-- **[Tutorials](docs/guides/)** - Schritt-für-Schritt Tutorials
-- **[Beispiele](examples/)** - Code-Beispiele
-- **[API-Referenz](docs/api/standard-library)** - Alle Funktionen
-
----
-
-## 🆘 Hilfe
-
-- **[Dokumentations-Übersicht](docs/README)** - Alle Dokumente
-- **[Häufige Probleme](docs/guides/getting-started.md#häufige-probleme)** - Lösungen
-- **[Forum](https://forum.birdapi.de/forum/)** - Community-Support
-
----
-
-**Version:** 3.1.0
+- [Multi-Target](docs/guides/multi-target)
+- [Getting Started](docs/guides/getting-started)
+- Beispiele unter `examples/00-simple-hello/`
 
 ---
 

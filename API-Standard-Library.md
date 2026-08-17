@@ -1,12 +1,8 @@
 # Standard Library API Reference
 
-VelinScript provides a rich standard library for common tasks. Version 3.1.0 includes 50+ modules with over 200+ functions.
+VelinScript stellt eine umfangreiche Standardbibliothek bereit. Module haben unterschiedliche Reifegrade (nutzbar, partiell, experimentell, test-only). Details und Ehrlichkeit: interne Klassifikation; öffentlich keine Production-Grade-Pauschalen.
 
-**Neu in Version 2.5**: 13 neue Module mit 117+ Funktionen hinzugefügt ✅  
-**Neu in Version 2.6**: 5 neue Module mit 50+ Funktionen hinzugefügt ✅  
-**Neu in Version 2.7**: 17 neue Module mit 120+ Funktionen hinzugefügt ✅  
-**Neu in Version 3.0.1**: IR, Borrow Checker, Prompt Optimizer ✅  
-**Neu in Version 3.1.0**: Multi-Target Compilation, erweiterte Parallelisierung ✅
+**Hinweis 3.5.0:** VelinScript 3.5.0 konzentriert sich auf den stabilen API-Entwicklungsweg mit Rust/Axum. LLM/ML und viele Infra-Module sowie eine vollständige Stdlib-Runtime liegen außerhalb dieses Stable-Umfangs. HTTP/`@Auth` im Default-Pfad: Decorators + Rust/Axum; `@Auth` prüft die Präsenz des Authorization-Headers.
 
 ## Table of Contents
 

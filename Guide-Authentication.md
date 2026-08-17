@@ -1,8 +1,12 @@
 # Tutorial 6: Authentication & Authorization
 
-Lerne, wie du Authentication und Authorization in VelinScript implementierst.
+Lerne, wie du Endpunkte mit `@Auth` schützt.
 
-## JWT Authentication
+`@Auth` schützt Routen gezielt; öffentliche Routen ohne `@Auth` bleiben ohne Auth-Middleware erreichbar.
+
+**3.5.0:** Der stabile Rust/Axum-Pfad prüft das Vorhandensein des `Authorization`-Headers (401 ohne Header). JWT-basierte Tokenvalidierung ist nicht Teil des stabilen 3.5.0-Umfangs. Die folgenden JWT-Beispiele sind erweiterte/Stdlib-Muster außerhalb dieses Stable-Defaults.
+
+## JWT Authentication (erweitert / außerhalb Stable 3.5.0)
 
 ### Token generieren
 

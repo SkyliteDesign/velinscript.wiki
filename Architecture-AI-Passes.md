@@ -1,13 +1,13 @@
 # KI-Compiler-Passes (Version 3.0.1 / 3.1.0)
 
 **Version:** 3.0.1 / 3.1.0  
-**Status:** ✅ Vollständig implementiert
+**Status:** Architektur / Experimental — nicht Teil des stabilen 3.5.0-Produktumfangs (kein GA-Claim für echte AI-Sandbox-Ausführung).
 
 ---
 
 ## Übersicht
 
-VelinScript 3.0 führt revolutionäre KI-basierte Compiler-Passes ein, die Code automatisch analysieren, optimieren und generieren. Diese Passes nutzen Large Language Models (LLMs) als Co-Prozessor für intelligente Code-Verarbeitung.
+VelinScript enthält optionale KI-basierte Compiler-Passes. Für den Stable-Pfad 3.5.0 (Rust/Axum HTTP/`@Auth`) sind sie nicht erforderlich.
 
 ## KI-Compiler-Passes
 

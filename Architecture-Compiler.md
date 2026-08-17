@@ -26,9 +26,7 @@ Der `VelinCompiler` ist das Herzstück des Compilers und orchestriert alle Compi
 - Pass-basierte Architektur
 - Konfigurierbare Feature Flags
 - Globaler Compilation Context
-- Fehler-Aggregation mit intelligenten Lösungsvorschlägen ✅ (Verbessert in 3.1.0)
-- Separate Warnings-Sammlung ✅ (Neu in 3.1.0)
-- Fehlerstatistiken und Export-Funktionen ✅ (Neu in 3.1.0)
+- Fehler-Aggregation
 
 ### Pass-System
 
@@ -69,7 +67,6 @@ Der Compiler verwendet ein Pass-System, bei dem jeder Pass eine spezifische Aufg
 
 **Siehe auch:** 
 - [Pass-Verlauf & Funktionsweise](./pass-verlauf) ✅ (Neu in 3.1.0) - Detaillierte Erklärung aller Passes
-- [Fehlerbehandlung & Lösungsvorschläge](./error-handling) ✅ (Neu in 3.1.0) - Umfassendes Fehlerbehandlungssystem
 - [ParserPass](./parser-pass) ✅ (Neu in 3.1.0) - Parsing & Modul-Auflösung
 - [DesugaringPass](./desugaring-pass) ✅ (Neu in 3.1.0) - Syntaktischer Zucker Transformation
 - [CodeOrderingPass](./code-ordering-pass) ✅ (Neu in 3.1.0) - Automatische Code-Sortierung
@@ -200,21 +197,7 @@ Der Compiler generiert automatisch:
 
 ---
 
-## Error Handling & Observability ✅ (Verbessert in 3.1.0)
-
-**Siehe:** [Fehlerbehandlung & Lösungsvorschläge](./error-handling) ✅ (Neu in 3.1.0) für vollständige Dokumentation.
-
-### Compiler-Fehlerbehandlung
-
-Der Compiler verfügt über ein umfassendes Fehlerbehandlungssystem:
-
-- **Intelligente Lösungsvorschläge:** Alle Fehlertypen erhalten kontextbezogene Vorschläge
-- **Separate Warnings:** Warnings werden nicht mehr als Errors behandelt
-- **Fehlerstatistiken:** Detaillierte Statistiken über alle Fehlertypen
-- **Export-Funktionen:** JSON- und HTML-Export verfügbar
-- **Zentrale API:** `context.add_error()`, `context.add_warning()`, `context.add_info()`
-
-### Runtime Error Handling
+## Error Handling & Observability
 
 **Status:** ✅ Vollständig implementiert
 
@@ -657,7 +640,7 @@ let response = await @llm.analyze(text);
 
 ---
 
-**Letzte Aktualisierung:** 2026-02-02  
+**Letzte Aktualisierung:** 2026-01-30  
 **Version:** 3.1.0
 
 ---

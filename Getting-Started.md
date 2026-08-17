@@ -2,6 +2,10 @@
 
 Willkommen bei VelinScript! Diese Anleitung führt dich durch die ersten Schritte.
 
+**Velisch** = Sprache / Produkt · **VelinScript** = Compiler (`velin`) · Einstieg: [velisch.info](https://velisch.info).
+
+VelinScript 3.5.0 konzentriert sich auf den stabilen API-Entwicklungsweg mit Rust/Axum. Weitere Funktionen wie zusätzliche Target-Runtimes, erweiterte Authentifizierung, AI-Sandbox-Ausführung und weitere Runtime-Module befinden sich außerhalb dieses 3.5.0-Stable-Umfangs.
+
 ## Installation
 
 ### Voraussetzungen
@@ -22,9 +26,10 @@ cd velinscript
 cd compiler
 cargo build --release
 
-# Binary ist in: compiler/target/release/velin-compiler
+# Binary: compiler/target/release/velin
 # Optional: In PATH einbinden
 export PATH=$PATH:$(pwd)/target/release
+velin --version
 ```
 
 #### Option 2: Installation Script
@@ -209,11 +214,7 @@ export PATH=$PATH:$(pwd)/target/release
 
 **Hinweis:** Der Binary heißt `velin-compiler` (oder `velin-compiler.exe` auf Windows), aber der Befehl ist `velin`. Stelle sicher, dass der Binary im PATH ist oder erstelle einen Alias/Symlink.
 
-### Fehlerbehandlung ✅ (Verbessert in 3.1.0)
-
-Der VelinScript Compiler bietet umfassende Fehlerbehandlung mit intelligenten Lösungsvorschlägen:
-
-#### Type Errors
+### Type Errors
 
 Nutze `velin check` um Type-Fehler zu finden:
 

@@ -1,6 +1,6 @@
 # 📚 VelinScript Dokumentation - Zentrale Übersicht
 
-Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
+Willkommen zur Dokumentation von VelinScript 3.5.0!
 
 ---
 
@@ -8,7 +8,6 @@ Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 
 **Neu hier?** Starte mit dem [Getting Started Guide](guides/getting-started)!
 
-- **[Warum VelinScript? Pitch + Wow-Example + 5-Minuten-Tutorial](../bauplan/VELINSCRIPT_PITCH_START)**
 - **[📖 Getting Started](guides/getting-started)** - Dein erster Einstieg in VelinScript
 - **[📋 Language Specification](language/specification)** - Vollständige Sprachspezifikation
 - **[🎯 Wann nutze ich was?](wann-nutze-ich-was)** - Entscheidungshilfe für Tools und Features
@@ -73,7 +72,6 @@ Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 ### Core-Architektur
 - **[Compiler Architecture](architecture/compiler-architecture)** - Pass-System und Core
 - **[Pass-Verlauf & Funktionsweise](architecture/pass-verlauf)** ✅ (Neu in 3.1.0) - Detaillierte Erklärung aller Passes
-- **[Fehlerbehandlung & Lösungsvorschläge](architecture/error-handling)** ✅ (Neu in 3.1.0) <- 25.01.2026 -> Extra - Umfassendes Fehlerbehandlungssystem
 - **[ParserPass](architecture/parser-pass)** ✅ (Neu in 3.1.0) - Parsing & Modul-Auflösung
 - **[DesugaringPass](architecture/desugaring-pass)** ✅ (Neu in 3.1.0) - Syntaktischer Zucker Transformation
 - **[CodeOrderingPass](architecture/code-ordering-pass)** ✅ (Neu in 3.1.0) - Automatische Code-Sortierung
@@ -84,7 +82,7 @@ Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 ### Erweiterte Features
 - **[Type Inference](architecture/type-inference)** ✅ (Neu in 3.1.0) - Automatische Type-Inference System
 - **[Code Ordering](architecture/code-ordering)** ✅ (Neu in 3.1.0) - Automatische Code-Sortierung
-- **[Multi-Target Compilation](architecture/multi-target-compilation)** - 8 Zielsprachen Support
+- **[Multi-Target Compilation](architecture/multi-target-compilation)** - Mehrere Zielsprachen (HTTP-Referenz: Rust/Axum)
 - **[IR-Repräsentation](architecture/ir-representation)** - Intermediate Representation
 - **[Borrow Checker](architecture/borrow-checker)** - Ownership & Borrowing System
 - **[Parallelization](architecture/parallelization)** - Automatische Parallelisierung
@@ -92,7 +90,7 @@ Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 
 ### KI-Features
 - **[AI Compiler Passes](architecture/ai-compiler-passes)** - KI-basierte Code-Analyse
-- **[System Generation](architecture/system-generation)** - Boilerplate-freie System-Generierung
+- **[System Generation](architecture/system-generation)** - REST/Axum-Grundgerüste; Auth/DB/AI Experimental
 
 ---
 
@@ -136,12 +134,11 @@ Willkommen zur vollständigen Dokumentation von VelinScript 3.1.0!
 ## 💡 Beispiele
 
 ### Code-Beispiele
-- **[Multi-Target Examples](examples/multi-target-examples)** - Beispiele für alle 8 Zielsprachen
+- **[Multi-Target Examples](examples/multi-target-examples)** - Beispiele für mehrere Zielsprachen
 - **[AI Smart Home](examples/08-ai-smart-home)** - Smart Home Beispiel
 
 ### Projekt-Beispiele
 Siehe [examples/](../../examples/) für vollständige Beispiel-Projekte:
-- **[System Diagnosis](system-diagnose)** ✅ (Neu in 3.1.0) - Umfassendes System Monitoring und Security Checks (2,372 LoC)
 - **[01-hello-api](../../examples/01-hello-api/)** - Einfaches Einstiegsbeispiel
 - **[02-llm-chat](../../examples/02-llm-chat/)** - LLM-Integration
 - **[05-ultimate-showcase](../../examples/05-ultimate-showcase/)** - Alle Features
@@ -190,5 +187,5 @@ Siehe [examples/](../../examples/) für vollständige Beispiel-Projekte:
 
 ---
 
-**Letzte Aktualisierung:** 2026-02-02  
-**Version:** 3.1.0
+**Letzte Aktualisierung:** 2026-01-30  
+**Version:** 3.5.0
